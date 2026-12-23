@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>17. Стилі HTML - Вбудовані Стилі CSS</title>
+<link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="shortcut icon" href="favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
+<style>
+h1   {color: blue;background-color: gray;"}
+p    {color: red;}
+</style>
+
+</head>
+<body>
+    <div>
+        <h1>Етап 17: Вбудовані Стилі (Inline CSS)</h1>
+        <h2>ПРИНЦИП: Локальне Стилізування</h2>
+        <p>
+            Це найпростіший, але найменш рекомендований спосіб застосувати стилі, використовуючи атрибут <code>style</code> безпосередньо в тезі HTML.
+        </p>
+
+        <h3 style="color: blue; background-color: #ffe0e0; padding: 10px; border-radius: 5px;">
+            Цей заголовок червоний та має фон
+        </h3>
+
+        <p style="font-size: 18px; font-weight: bold; text-decoration: underline;">
+            Цей параграф жирний, підкреслений та має збільшений шрифт.
+        </p>
+        
+        <p>
+            Формат завжди: <strong>властивість: значення;</strong>. Властивості розділяються крапкою з комою (<code>;</code>).
+        </p>
+
+        <p>
+            <strong>Обов'язково:</strong> Спробуйте змінити значення <code>color</code> у тезі <code>&lt;h3&gt;</code> на <code>blue</code>.
+        </p>
+        <hr>
+    </div>
+</body>
+</html>
